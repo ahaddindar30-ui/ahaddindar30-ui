@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Ahad 👋
 
-<!--
-**ahaddindar30-ui/ahaddindar30-ui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Java Developer | Building practical software and learning every day
 
-Here are some ideas to get you started:
+## About Me
+I’m a Java developer passionate about building useful, clean, and scalable applications.
+I enjoy solving problems, working on real-world projects, and continuously improving my skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- Java (Core Java, OOP)
+- Git & GitHub
+- SQL
+- Basic Data Structures & Algorithms
+- Currently learning: Spring Boot
+
+## Featured Projects
+- [Loan Calculator](https://github.com/ahaddindar30-ui/Loan-Calculator)
+  A Java application for calculating loan installments, monthly payments, and total interest.
+
+- [Customer Management System](https://github.com/ahaddindar30-ui/customer-management)
+  A simple Java project for managing customer records efficiently.
+
+## Goals
+- Improve my Java backend skills
+- Learn Spring Boot and REST APIs
+- Build more real-world projects
+- Write clean, maintainable code
+
+## Contact
+- Email: ahaddindar30@gmail.com
+
+---
+
+> “Code is not just written to work — it should be written to last.”
+
+
